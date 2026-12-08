@@ -1,6 +1,6 @@
 cask "counterphase" do
-  version "0.1.0,1240"
-  sha256 "6a6e15aae6fcb8028c7cc0f8423c53aeea4588af2b0683ad7f683d9d3b01a590"
+  version "0.1.1,1267"
+  sha256 "109661e9b28f8c8989294583f24b73275ba0bc0161bd60774d5efe89d585ad47"
 
   url "https://counterphase.app/downloads/Counterphase-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Counterphase"
