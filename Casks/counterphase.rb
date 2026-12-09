@@ -2,7 +2,7 @@ cask "counterphase" do
   version "0.1.1,1267"
   sha256 "109661e9b28f8c8989294583f24b73275ba0bc0161bd60774d5efe89d585ad47"
 
-  url "https://counterphase.app/downloads/Counterphase-#{version.csv.first}-#{version.csv.second}.dmg"
+  url "https://github.com/counterphase-app/counterphase/releases/download/v#{version.csv.first}/Counterphase-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Counterphase"
   desc "Noise cancellation for your mail, feeds, podcasts, calendar and agents"
   homepage "https://counterphase.app/"
